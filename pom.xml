@@ -17,18 +17,18 @@
     <bytebuddy.version>1.18.17</bytebuddy.version>
     <forester.version>1.039</forester.version>
     <jackson2.version>2.23</jackson2.version>
-    <jackson3.version>3.3.0</jackson3.version>
+    <jackson3.version>3.3.1</jackson3.version>
     <jaxb.version>4.0.10</jaxb.version>
     <jcolorbrewer.version>5.2</jcolorbrewer.version>
     <log4j.version>2.26.1</log4j.version>
-    <logback.version>1.6.8</logback.version>
+    <logback.version>1.6.10</logback.version>
     <maven.compiler.source>17</maven.compiler.source>
     <maven.compiler.target>17</maven.compiler.target>
     <mmtf.version>1.0.11</mmtf.version>
     <msgpack.version>0.9.12</msgpack.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <slf4j.version>2.0.20</slf4j.version>
-    <spring.boot.version>4.2.0</spring.boot.version>
+    <spring.boot.version>4.2.1</spring.boot.version>
     <xmlgraphics.version>2.12</xmlgraphics.version>
   </properties>
   <dependencyManagement>
@@ -71,7 +71,7 @@
       <dependency>
         <groupId>com.google.errorprone</groupId>
         <artifactId>error_prone_annotations</artifactId>
-        <version>2.53.0</version>
+        <version>2.54.0</version>
       </dependency>
       <dependency>
         <groupId>com.h2database</groupId>
